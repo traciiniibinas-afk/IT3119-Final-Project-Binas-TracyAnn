@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #17293b;
+}
+
+.container {
+  max-width: 860px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+}
+
+h1,
+h2 {
+  color: #17293b;
+}
+
+h1 {
+  text-align: center;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 11px;
+  margin: 7px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button {
+  background: #234c70;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #173650;
+}
+
+button.secondary {
+  background: #64748b;
+}
+
+button.danger {
+  background: #b42318;
+}
+
+button.small {
+  width: auto;
+  padding: 7px 12px;
+  margin-right: 5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.section {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+}
+
+.record {
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: white;
+}
+
+.record p {
+  margin: 5px 0;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+.message {
+  padding: 10px;
+  margin: 10px 0;
+  background: #eef4f8;
+  border-radius: 5px;
+  white-space: pre-wrap;
+}
+
+.message.error {
+  background: #fff0f0;
+  color: #a11;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 16px;
+    margin: 10px auto;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
